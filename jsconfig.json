@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",                    // 基础路径为项目根目录
+    "paths": {
+      "@/*": ["src/*"]                // @ 符号映射到 src 目录
+    },
+    "target": "ESNext",               // 目标 JavaScript 版本
+    "module": "ESNext",               // 模块系统
+    "moduleResolution": "node",       // 模块解析方式
+    "allowJs": true,                  // 允许 JavaScript 文件
+    "checkJs": false                  // 不检查 JS 类型（可选）
+  },
+  "include": [
+    "src/**/*"                        // 包含 src 目录下所有文件
+  ],
+  "exclude": [
+    "node_modules",                   // 排除 node_modules
+    "dist"                            // 排除构建输出目录
+  ]
+}
